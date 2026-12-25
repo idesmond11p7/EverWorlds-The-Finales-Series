@@ -100,3 +100,14 @@ Progress is not measured by document count, jargon density or architectural gran
 ## Current status
 
 The branch and programme documents are being established as a parallel development package. Existing files on main are not being overwritten. This first tranche is a planning and research foundation, not a runtime release.
+
+
+## Current repository state
+
+- Development branch: `shipsim/research-programme-2026-12`
+- Draft pull request: https://github.com/idesmond11p7/EverWorlds-The-Finales-Series/pull/1
+- Programme directory: 24 files (initial tranche).
+- Main branch: unchanged.
+- Runtime code: unchanged.
+- Test execution: none claimed; this tranche is documentation, research and source review.
+- Research status: three focused scholarly runs completed and archived; remaining domain dossiers queued because the research service reached its included-usage limit.
