@@ -74,6 +74,9 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | GHF-16 | Related Repository Forensic Review | Everworld-6 implementation, Lorekeeper ontology and Ledger boundaries |
 | SRC-17 | GitHub Recovery Register | SHIPSIM path history, related repositories and source gaps |
 | TL-18 | Tool Landscape and Integration Options | Officially documented tools and candidate integration roles |
+| FORM-19 | Formal Ontology, Causality and Simulation Research | Focused scholarly synthesis; evidence screened |
+| AGENT-20 | Agents, Cognition and Social Simulation Research | Focused scholarly synthesis; evidence screened |
+| EVID-21 | Focused Research Evidence Screening | Source-level screening and priority bibliography |
 
 ## Non-negotiable programme rules
 
