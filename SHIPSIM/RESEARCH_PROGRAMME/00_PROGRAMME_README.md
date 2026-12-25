@@ -69,6 +69,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | RND-11 | Sensory and Narrative Rendering | Simulation-grounded prose, visual and acoustic rendering |
 | RP-12 | Cross-Disciplinary Research Synthesis | Initial scholarly research output; discovery-level, not fully screened |
 | EVID-13 | Research Evidence Audit | Source-quality screening and remaining literature gaps |
+| RQ-14 | Research Queue and Thread Register | Active and completed scholarly research runs |
 
 ## Non-negotiable programme rules
 
