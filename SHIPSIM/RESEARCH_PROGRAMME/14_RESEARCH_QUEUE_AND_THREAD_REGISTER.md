@@ -38,8 +38,10 @@
 - Thread ID: BxRdhAgBTDSs9H0ERgrqSw
 - Interaction ID: 4Ufoh8cuTfmD7VTTr5tXzw
 - URL: https://consensus.app/search/research-the-knowledge-base-shipsim-needs-for-comp/BxRdhAgBTDSs9H0ERgrqSw/
-- Status at dispatch: RUNNING.
+- Status: COMPLETE; 3 research steps reported.
+- Artifact: 15_NARRATIVE_AESTHETICS_SENSORY_HCI_RESEARCH.md (26,548 characters; saved to GitHub).
 - Scope: narratology, interactive narrative, prose craft, dialogue, HCI, natural-language interfaces, visual design, materiality, acoustics, psychoacoustics and sound.
+- Note: source-quality screening and claim-level extraction remain required.
 
 ## Remaining research queues
 
