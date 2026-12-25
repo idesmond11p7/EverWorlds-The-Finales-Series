@@ -72,6 +72,8 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | RQ-14 | Research Queue and Thread Register | Active and completed scholarly research runs |
 | RND-15 | Narrative, Aesthetics, Sensory and HCI Research | Focused scholarly synthesis; screening pending |
 | GHF-16 | Related Repository Forensic Review | Everworld-6 implementation, Lorekeeper ontology and Ledger boundaries |
+| SRC-17 | GitHub Recovery Register | SHIPSIM path history, related repositories and source gaps |
+| TL-18 | Tool Landscape and Integration Options | Officially documented tools and candidate integration roles |
 
 ## Non-negotiable programme rules
 
