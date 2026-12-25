@@ -71,6 +71,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | EVID-13 | Research Evidence Audit | Source-quality screening and remaining literature gaps |
 | RQ-14 | Research Queue and Thread Register | Active and completed scholarly research runs |
 | RND-15 | Narrative, Aesthetics, Sensory and HCI Research | Focused scholarly synthesis; screening pending |
+| GHF-16 | Related Repository Forensic Review | Everworld-6 implementation, Lorekeeper ontology and Ledger boundaries |
 
 ## Non-negotiable programme rules
 
