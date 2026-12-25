@@ -78,6 +78,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | AGENT-20 | Agents, Cognition and Social Simulation Research | Focused scholarly synthesis; evidence screened |
 | EVID-21 | Focused Research Evidence Screening | Source-level screening and priority bibliography |
 | RB-22 | Research Backlog and Execution Schedule | Fifteen discipline work packages and cross-domain sequence |
+| LEG-23 | Legacy v0.2 Reconciliation | Extract reusable history without overriding v0.4/v5.0 |
 
 ## Non-negotiable programme rules
 
