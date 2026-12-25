@@ -62,6 +62,13 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | RP-04 | Validation Bench | Test families, scenarios, metrics and release gates |
 | RP-05 | Reconstruction Register | What is known, recovered, inferred and unresolved |
 | RP-06 | Runtime Readiness Plan | Route from research to playable system |
+| OP-07 | Open Ontology Protocol | Discovery, provisional modelling and model-adequacy checks |
+| UX-08 | Natural-Language Customisation | Consequence-weighted questions and accessible deep configuration |
+| EP-09 | Epistemic and Persistence Model | Separate world, agent, player, presentation and evidence states |
+| CAP-10 | Capability Ontology Reconstruction | General capability/power reconstruction without universal assumptions |
+| RND-11 | Sensory and Narrative Rendering | Simulation-grounded prose, visual and acoustic rendering |
+| RP-12 | Cross-Disciplinary Research Synthesis | Initial scholarly research output; discovery-level, not fully screened |
+| EVID-13 | Research Evidence Audit | Source-quality screening and remaining literature gaps |
 
 ## Non-negotiable programme rules
 
