@@ -112,3 +112,15 @@ The branch and programme documents are being established as a parallel developme
 - Runtime code: unchanged.
 - Test execution: no external runtime test suite claimed. The prompt has been consolidated from the supplied architecture and recovered campaign requirements; live roleplay trials remain the next validation step.
 - Research status: three focused scholarly runs completed and archived; remaining domain dossiers queued because the research service reached its included-usage limit.
+
+## Playable release
+
+The current user-facing prompt is maintained separately from the research programme:
+
+- **SHIPSIM Final Playable Prompt 1.0:** [`SHIPSIM/RELEASES/SHIPSIM_FINAL_PLAYABLE_PROMPT.md`](../RELEASES/SHIPSIM_FINAL_PLAYABLE_PROMPT.md)
+- Purpose: paste as the model's system/instructions prompt, then provide a world, premise, character or save-state.
+- It synthesizes the latest user-supplied v0.4/v5.0 meta-architecture with the recoverable v0.3 campaign/runtime requirements and the programme's design improvements.
+- It is a model-host-dependent prompt candidate, not a deterministic simulation implementation. Cross-session persistence, browsing and external actions depend on the host's actual tools and memory.
+- The prompt is intentionally compact relative to the research archive and begins play without requiring the user to read the architecture documents.
+
+The release does not claim that the full v0.3 source was recovered: the supplied v0.3 paste still ends mid-Section 22. Its visible requirements were retained and the missing remainder was not invented as source text.
