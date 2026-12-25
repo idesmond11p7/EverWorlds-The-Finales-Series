@@ -68,3 +68,33 @@ When a thread completes:
 ## Status discipline
 
 A thread marked RUNNING is not a result. A completed report is not necessarily a reliable report. A saved artifact is not an accepted architecture change.
+
+
+## Additional focused research completions
+
+### RQ-14A — Formal ontology, causality and simulation foundations
+- Thread ID: 0lqsZOXWSW6uLuQkm012ow
+- Interaction ID: tC06-zRYRaOZDALXy3fOfA
+- URL: https://consensus.app/search/research-a-rigorous-practical-literature-map-for-s/0lqsZOXWSW6uLuQkm012ow/
+- Status: COMPLETE; 4 research steps reported.
+- Artifact: 19_FORMAL_ONTOLOGY_CAUSAL_SIMULATION_RESEARCH.md (38,187 characters; saved to GitHub).
+- Citations returned: 18.
+- Evidence screening: EVID-21.
+
+### RQ-14B — Agents, cognition, relationships and social-world simulation
+- Thread ID: catOYM-fR5ytlakol9ZBUA
+- Interaction ID: guTj1CWdSA-vtN6FmcBBXw
+- URL: https://consensus.app/search/build-a-research-synthesis-for-shipsim-on-agent-an/catOYM-fR5ytlakol9ZBUA/
+- Status: COMPLETE; 5 research steps reported.
+- Artifact: 20_AGENTS_COGNITION_SOCIAL_SIMULATION_RESEARCH.md (32,924 characters; saved to GitHub).
+- Citations returned: 17.
+- Evidence screening: EVID-21.
+
+### RQ-14C — Narrative, aesthetics, sensory realism and adaptive HCI
+- Status: COMPLETE; artifact saved as 15_NARRATIVE_AESTHETICS_SENSORY_HCI_RESEARCH.md.
+- Citations returned: 12.
+- Evidence screening: EVID-21.
+
+## Current research agent quota state
+
+A further dispatch attempt for three additional large research threads (physical sciences/materials/biology; economics/institutions/ecology/history; AI/software/memory/tools) returned a usage-limit response. Those three threads were NOT created. The remaining research domains are recorded in RP-02, RP-03 and RP-01 for continued work when research capacity is available. Do not claim those three topics have been researched by the agent.
