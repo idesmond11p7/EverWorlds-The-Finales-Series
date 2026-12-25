@@ -77,6 +77,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | FORM-19 | Formal Ontology, Causality and Simulation Research | Focused scholarly synthesis; evidence screened |
 | AGENT-20 | Agents, Cognition and Social Simulation Research | Focused scholarly synthesis; evidence screened |
 | EVID-21 | Focused Research Evidence Screening | Source-level screening and priority bibliography |
+| RB-22 | Research Backlog and Execution Schedule | Fifteen discipline work packages and cross-domain sequence |
 
 ## Non-negotiable programme rules
 
