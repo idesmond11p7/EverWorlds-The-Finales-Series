@@ -70,6 +70,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | RP-12 | Cross-Disciplinary Research Synthesis | Initial scholarly research output; discovery-level, not fully screened |
 | EVID-13 | Research Evidence Audit | Source-quality screening and remaining literature gaps |
 | RQ-14 | Research Queue and Thread Register | Active and completed scholarly research runs |
+| RND-15 | Narrative, Aesthetics, Sensory and HCI Research | Focused scholarly synthesis; screening pending |
 
 ## Non-negotiable programme rules
 
