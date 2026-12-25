@@ -79,6 +79,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | EVID-21 | Focused Research Evidence Screening | Source-level screening and priority bibliography |
 | RB-22 | Research Backlog and Execution Schedule | Fifteen discipline work packages and cross-domain sequence |
 | LEG-23 | Legacy v0.2 Reconciliation | Extract reusable history without overriding v0.4/v5.0 |
+| SHIP-10-REVIEW-24 | v0.3 Full Dissection and Integration | Recovers campaign runtime, agency, mystery, UI, prose and world-expansion requirements |
 
 ## Non-negotiable programme rules
 
