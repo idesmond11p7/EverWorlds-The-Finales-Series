@@ -79,7 +79,7 @@ A familiar discipline such as physics, biology, economics or psychology may be u
 | EVID-21 | Focused Research Evidence Screening | Source-level screening and priority bibliography |
 | RB-22 | Research Backlog and Execution Schedule | Fifteen discipline work packages and cross-domain sequence |
 | LEG-23 | Legacy v0.2 Reconciliation | Extract reusable history without overriding v0.4/v5.0 |
-| SHIP-10-REVIEW-24 | v0.3 Full Dissection and Integration | Recovers campaign runtime, agency, mystery, UI, prose and world-expansion requirements |
+| SHIP-10-REVIEW-24 | v0.3 Full Dissection and Integration | Recovers campaign runtime, agency, mystery, UI, prose and world-expansion requirements |\n| REL-25 | Final Playable Prompt v1.0 | Consolidated, copy-ready SHIPSIM operating prompt for immediate world setup and roleplay |
 
 ## Non-negotiable programme rules
 
@@ -107,8 +107,8 @@ The branch and programme documents are being established as a parallel developme
 
 - Development branch: `shipsim/research-programme-2026-12`
 - Draft pull request: https://github.com/idesmond11p7/EverWorlds-The-Finales-Series/pull/1
-- Programme directory: 24 files (initial tranche).
+- Programme directory: initial research tranche plus subsequent v0.3 dissection and release registration.\n- Playable prompt: `SHIPSIM/RELEASES/SHIPSIM_FINAL_PLAYABLE_PROMPT_v1.0.md` (v1.0 candidate).
 - Main branch: unchanged.
 - Runtime code: unchanged.
-- Test execution: none claimed; this tranche is documentation, research and source review.
+- Test execution: no external runtime test suite claimed. The prompt has been consolidated from the supplied architecture and recovered campaign requirements; live roleplay trials remain the next validation step.
 - Research status: three focused scholarly runs completed and archived; remaining domain dossiers queued because the research service reached its included-usage limit.
